@@ -3,7 +3,7 @@
 3. Include your locale in
   -  **available_locales** in the [the application_helper](https://github.com/andrew/24pullrequests/blob/master/app/helpers/application_helper.rb) 
   -  the [application configuration](https://github.com/andrew/24pullrequests/blob/master/config/application.rb#L39) 
-4. Find the country image for your language from [here](https://www.dropbox.com/sh/vlpojkh1jhk5roo/XbLTTeZVNO), rename it to match the name of the locale, and place it in app/assets/images/flags.
+4. Get the country image for your language from [here](https://www.dropbox.com/sh/vlpojkh1jhk5roo/XbLTTeZVNO), rename it to match the name of the locale, and place it in app/assets/images/flags.
 
 **Bonus** Go through the existing locale files and [add the translated version of your language](https://github.com/andrew/24pullrequests/blob/master/config/locales/en.yml#L87). [Google translate](http://translate.google.com/) should be able to help you with that.
 
