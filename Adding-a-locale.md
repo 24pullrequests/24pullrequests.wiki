@@ -1,4 +1,7 @@
-1. Create a `<locale>.yml` in config/ - _for example en.yml for english, fr.yml for french_
+1. Create a `<locale>.yml` file in config/ using the relevant [two-letter ISO language code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
+
+ For example, en.yml for English, fr.yml for French, etc.
+
 2. Use en.yml as a reference to translate the variables
 3. Include your locale in
   -  **available_locales** in the [the application_helper](https://github.com/andrew/24pullrequests/blob/master/app/helpers/application_helper.rb) 
