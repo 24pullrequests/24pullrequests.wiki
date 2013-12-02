@@ -1,3 +1,3 @@
 Welcome to the 24pullrequests wiki!
 
-[Adding a locale](https://github.com/andrew/24pullrequests/wiki/Adding-a-locale)
+[Translating 24 Pull Requests to your language](https://github.com/andrew/24pullrequests/wiki/Adding-a-locale)
