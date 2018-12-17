@@ -1,1 +1,0 @@
-My namn is luiza 
